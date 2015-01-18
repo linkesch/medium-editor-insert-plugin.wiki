@@ -6,6 +6,7 @@ Current available addons:
 
 - **images**
 - **embeds** (either through oEmbed proxy, such as Iframely, or pre-defined parsers such as - Youtube, Vimeo, Twitter, Facebook, Instagram)
+- **tables** (only in v0.3)
 
 The plugin currently exists in 2 versions:
 
