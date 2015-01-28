@@ -10,10 +10,10 @@ Current available addons:
 
 The plugin currently exists in 2 versions:
 
-- **v0.3**
-  - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Getting-Started)
-  - [Configuration](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Configuration)
-- **v1.0-beta**
+- **v1.0**
   - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Getting-Started)
   - [Configuration](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Configuration)
   - [Upgrading from v0.3](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Upgrading-from-v0.3)
+- **v0.3**
+  - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Getting-Started)
+  - [Configuration](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Configuration)
