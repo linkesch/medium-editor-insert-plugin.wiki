@@ -1,6 +1,6 @@
 Welcome to the documentation of jQuery insert plugin for MediumEditor!
 
-The plugin expands capabilities of [MediumEditor](github.com/daviferreira/medium-editor) (a clone of medium.com WYSIWYG editor) and it enables users to insert into the editor various types of content (depending on available addons).
+The plugin expands capabilities of [MediumEditor](http://github.com/daviferreira/medium-editor) (a clone of medium.com WYSIWYG editor) and it enables users to insert into the editor various types of content (depending on available addons).
 
 Current available addons:
 
