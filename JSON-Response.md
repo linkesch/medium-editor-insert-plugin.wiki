@@ -14,5 +14,5 @@ In brief, response from the server after uploading any image should have a minim
 }
 ```
 
-For more detail information, read [wiki of jquery-file-upload plugin](https://github.com/blueimp/jQuery-File-Upload/wiki/JSON-Response).
+For more detail information, read [wiki](https://github.com/blueimp/jQuery-File-Upload/wiki/JSON-Response) of the jquery-file-upload plugin.
 
