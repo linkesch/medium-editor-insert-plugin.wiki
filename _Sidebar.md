@@ -6,6 +6,7 @@
 - **v0.3**
   - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Getting-Started)
   - [Configuration](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Configuration)
+- [JSON Response](https://github.com/orthes/medium-editor-insert-plugin/wiki/JSON-Response)
 - [Versioning](https://github.com/orthes/medium-editor-insert-plugin/wiki/Versioning)
 - [Development & Contributing](https://github.com/orthes/medium-editor-insert-plugin/wiki/Development-&-Contributing)
 - [License](https://github.com/orthes/medium-editor-insert-plugin/wiki/License)
