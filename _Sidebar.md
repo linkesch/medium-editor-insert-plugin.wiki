@@ -2,7 +2,7 @@
 - **v1.0**
   - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Getting-Started)
   - [Configuration](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Configuration)
-  - [JSON Response](https://github.com/orthes/medium-editor-insert-plugin/wiki/JSON-Response)
+  - [JSON Response](https://github.com/orthes/medium-editor-insert-plugin/wiki/Server-response)
   - [Upgrading from v0.3](https://github.com/orthes/medium-editor-insert-plugin/wiki/v1.0-Upgrading-from-v0.3)
 - **v0.3**
   - [Getting Started](https://github.com/orthes/medium-editor-insert-plugin/wiki/v0.3-Getting-Started)
