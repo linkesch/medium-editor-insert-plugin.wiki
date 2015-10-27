@@ -8,8 +8,8 @@ The plugin uses [Semantic Versioning](http://semver.org/) which in a nutshell me
 
 In other words: upgrading from v0.3 to v1.0 is not automatic and API has changed. But uprading from v1.0 to v1.1, v1.2 ... v1.9 will be easy without breaking changes.
 
-So in your **bower.json** file you can use version ```^1.0``` which will allow upgrading to the latest version without breaking backwards compatibility:
+So in your **bower.json** file you can use version ```^2.0``` which will allow upgrading to the latest version without breaking backwards compatibility:
 
 ```
-"medium-editor-insert-plugin": "^1.0"
+"medium-editor-insert-plugin": "^2.0"
 ```
